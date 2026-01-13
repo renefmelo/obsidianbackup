@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"225f6b96bf86e7ee","x":-720,"y":-520,"width":280,"height":80,"type":"text","text":"loop pra passar pelos livros e mostrar na pagina em cards"},
+		{"id":"79cd9baba5cdbb8e","x":-720,"y":-400,"width":250,"height":60,"type":"text","text":"faz um loop foreach"},
+		{"id":"1b1d7f544a93da4d","x":-720,"y":-300,"width":280,"height":100,"type":"text","text":"a cada livro que passar pega os dados (propriedades) dele "},
+		{"id":"b333c7166e7f3a6e","x":-720,"y":-160,"width":250,"height":60,"type":"text","text":"coloca as propriedades no DOM pra mostrar bonitinho"}
+	],
+	"edges":[]
+}
